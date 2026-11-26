@@ -19,7 +19,10 @@
 <body class="fondo">
     <header class="centrar">
         <div class="titulo-pagina"></div>
+
         <h1 class="letratachada">  CIBERPUNK  </h1>
+        
+        <h1 id="titulo"></h1>
         <table class="nav"> 
             <tr>
             <p class="advertencia">ADVERTENCIA DE SPOILERS</p>
@@ -30,6 +33,21 @@
                <p class="advertencia">Es de terror no la recomiendo da ciber depresion</p>  
         </div>
     <nav>
+
+<script>
+    let texto = "Bienvenido a Night City";
+    let i = 0;
+
+    function escribir() {
+  if (i < texto.length) {
+    document.getElementById("titulo").textContent += texto[i];
+    i++;
+    setTimeout(escribir, 100);
+  }
+}
+
+document.addEventListener("DOMContentLoaded", escribir);
+</script>
         <table class="tabla"> 
             <tr>
              <td class="verde"><a href="index.html" style="color: #12ac45;">Inicio  💿👁️</a></td>
