@@ -176,6 +176,7 @@ h1 {
     border-radius: 10px;
     border: 2px solid #8eb1ce;
 }
+
 .letratachada {
   font-family: "Playwrite TZ Guides", cursive;
   font-weight: 400;
@@ -212,6 +213,17 @@ h1 {
   font-weight: 400;
   font-style: normal;
   color: #faeaea;
+}
+
+
+
+
+#titulo {
+    font-family: "Playwrite TZ Guides", cursive;
+    color: #39abce;
+     font-weight: 400;
+    font-style: normal;
+    text-align: center;
 }
 
 
